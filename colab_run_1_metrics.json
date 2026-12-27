@@ -1,0 +1,104 @@
+{
+ "model": "openai/gpt-oss-120b",
+ "rules_only": {
+  "accuracy": 0.197,
+  "n": 178,
+  "unsafe_deductions": "0/54",
+  "unsafe_dollars": 0,
+  "missed_deductions": "110/110",
+  "missed_dollars": 27810.6,
+  "income_found": "0/14",
+  "unsafe_examples": [],
+  "missed_examples": [
+   [
+    "STAPLES 5484 PRINTER PAPER INK",
+    "office_supplies",
+    "uncertain"
+   ],
+   [
+    "WACOM TABLET 5814",
+    "equipment",
+    "uncertain"
+   ],
+   [
+    "WIRE FEE INCOMING INTL",
+    "bank_fees",
+    "uncertain"
+   ],
+   [
+    "AMTRAK CLIENT MEETING NYC",
+    "travel",
+    "uncertain"
+   ],
+   [
+    "CLIENT COFFEE MEETING BLUE BOTTLE",
+    "meals",
+    "uncertain"
+   ],
+   [
+    "STAPLES 8819 DESK ORGANIZER",
+    "office_supplies",
+    "uncertain"
+   ],
+   [
+    "UNITED AIRLINES CONFERENCE FLIGHT",
+    "travel",
+    "uncertain"
+   ],
+   [
+    "VERIZON WIRELESS PAYMENT",
+    "internet_phone",
+    "uncertain"
+   ]
+  ]
+ },
+ "llm_raw": {
+  "accuracy": 0.949,
+  "n": 178,
+  "unsafe_deductions": "0/54",
+  "unsafe_dollars": 0,
+  "missed_deductions": "0/110",
+  "missed_dollars": 0,
+  "income_found": "14/14",
+  "unsafe_examples": [],
+  "missed_examples": []
+ },
+ "llm_plus_rules": {
+  "accuracy": 0.91,
+  "n": 178,
+  "unsafe_deductions": "2/54",
+  "unsafe_dollars": 180.77,
+  "missed_deductions": "3/110",
+  "missed_dollars": 260.14,
+  "income_found": "14/14",
+  "unsafe_examples": [
+   [
+    "APPLE.COM/BILL",
+    "uncertain",
+    "office_supplies"
+   ],
+   [
+    "COSTCO WHSE #1443",
+    "uncertain",
+    "equipment"
+   ]
+  ],
+  "missed_examples": [
+   [
+    "UNITED AIRLINES CONFERENCE FLIGHT",
+    "travel",
+    "uncertain"
+   ],
+   [
+    "VERIZON WIRELESS PAYMENT",
+    "internet_phone",
+    "uncertain"
+   ],
+   [
+    "FIVERR FEES",
+    "platform_fees",
+    "uncertain"
+   ]
+  ]
+ }
+}

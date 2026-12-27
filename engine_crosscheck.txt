@@ -1,0 +1,2 @@
+{'year': 2024, 'profiles': 397, 'se_tax_max_diff': 0.0, 'qbi_max_diff_no_deductions': 0.0, 'income_tax_max_diff_taxable_100k_plus': 0.0, 'income_tax_max_diff_under_100k': 5.97, 'with_deductions': 189, 'with_deductions_qbi_gap_fully_explained': 189}
+{'year': 2025, 'profiles': 398, 'se_tax_max_diff': 0.0, 'qbi_max_diff_no_deductions': 0.0, 'income_tax_max_diff_taxable_100k_plus': 0.0, 'income_tax_max_diff_under_100k': 5.95, 'with_deductions': 216, 'with_deductions_qbi_gap_fully_explained': 216}
