@@ -1,0 +1,6 @@
+streamlit>=1.40
+pandas>=2.2
+openai>=1.40
+pytest>=8
+# optional, only for eval_engine.py (independent cross-check):
+# tenforty
