@@ -1,0 +1,65 @@
+{
+  "_note": "Single filer only. 2026 and 2027 are the numbers this tool is built for. 2024 and 2025 are kept only to cross-check the engine against an independent open-source calculator.",
+  "years": {
+    "2024": {
+      "use": "validation only",
+      "standard_deduction": 14600,
+      "bracket_floors": [0, 11600, 47150, 100525, 191950, 243725, 609350],
+      "rates": [0.10, 0.12, 0.22, 0.24, 0.32, 0.35, 0.37],
+      "ss_wage_base": 168600,
+      "qbi_threshold": 191950,
+      "qbi_min_deduction": 0,
+      "qbi_min_aggregate": 0,
+      "source": "IRS Rev. Proc. 2023-34; SSA 2024 wage base"
+    },
+    "2025": {
+      "use": "validation only",
+      "standard_deduction": 15750,
+      "bracket_floors": [0, 11925, 48475, 103350, 197300, 250525, 626350],
+      "rates": [0.10, 0.12, 0.22, 0.24, 0.32, 0.35, 0.37],
+      "ss_wage_base": 176100,
+      "qbi_threshold": 197300,
+      "qbi_min_deduction": 0,
+      "qbi_min_aggregate": 0,
+      "source": "IRS Rev. Proc. 2024-40 as amended by P.L. 119-21; SSA 2025 wage base"
+    },
+    "2026": {
+      "use": "supported",
+      "standard_deduction": 16100,
+      "bracket_floors": [0, 12400, 50400, 105700, 201775, 256225, 640600],
+      "rates": [0.10, 0.12, 0.22, 0.24, 0.32, 0.35, 0.37],
+      "ss_wage_base": 184500,
+      "qbi_threshold": 201750,
+      "qbi_min_deduction": 400,
+      "qbi_min_aggregate": 1000,
+      "source": "IRS Rev. Proc. 2025-32 (IR-2025-103, 9 Oct 2025); SSA wage base $184,500"
+    },
+    "2027": {
+      "use": "supported",
+      "standard_deduction": 16600,
+      "bracket_floors": [0, 12800, 52025, 109125, 208325, 264550, 661375],
+      "rates": [0.10, 0.12, 0.22, 0.24, 0.32, 0.35, 0.37],
+      "irs_published_cumulative_tax_at_floors": [0, 1280.00, 5987.00, 18549.00, 42357.00, 60349.00, 199237.75],
+      "ss_wage_base": 192300,
+      "qbi_threshold": 208300,
+      "qbi_min_deduction": 415,
+      "qbi_min_aggregate": 1030,
+      "source": "IRS Rev. Proc. 2026-35 (IR-2026-133, 5 Nov 2026); SSA wage base $192,300 (announced 14 Oct 2026)"
+    }
+  },
+  "se_tax": {
+    "net_earnings_factor": 0.9235,
+    "min_net_earnings": 400,
+    "social_security_rate": 0.124,
+    "medicare_rate": 0.029,
+    "additional_medicare_rate": 0.009,
+    "additional_medicare_threshold_single": 200000
+  },
+  "estimated_tax": {
+    "min_balance_due_to_require_payments": 1000,
+    "current_year_safe_harbor": 0.90,
+    "prior_year_safe_harbor": 1.00,
+    "prior_year_safe_harbor_high_income": 1.10,
+    "high_income_agi": 150000
+  }
+}
